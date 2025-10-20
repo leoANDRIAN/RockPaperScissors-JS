@@ -9,4 +9,9 @@ function getComputerChoice() {
     }
 }
 
+function getHumanChoice() {
+    return prompt("Choose between Rock, Paper or Scissor")
+}
+
 console.log(getComputerChoice())
+console.log(getHumanChoice())
