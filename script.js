@@ -50,7 +50,20 @@ function playRound(humanChoice, computerChoice) {
     }
 }
 
+function playGame() {
+    for (let i = 0; i < 5; i++) {
+        playRound(getHumanChoice(), getComputerChoice())
+    }
+    if (humanScore > computerScore) {
+        console.log(`Human win with ${humanScore} bouts against ${computerScore}`)
+    } else if (humanScore < computerScore) {
+        console.log(`Computer win with ${computerScore} bouts against ${humanScore}`)
+    } else {
+        console.log("DRAW")
+    }
+}
+
 let humanScore = 0
 let computerScore = 0
 
-playRound(getHumanChoice(), getComputerChoice())
+playGame()
